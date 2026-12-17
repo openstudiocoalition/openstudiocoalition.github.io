@@ -109,5 +109,5 @@ echo ""
 success "Build complete."
 if $COPY_TO_ROOT; then
   echo ""
-  echo "  To preview locally, run:  npx http-server . -p 8080 -o"
+  echo "  To preview locally, run:  http-server -p 8080 -c-1"
 fi

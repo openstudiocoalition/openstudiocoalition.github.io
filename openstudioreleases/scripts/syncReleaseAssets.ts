@@ -80,6 +80,7 @@ const run = async () => {
   // check if file exists on storage
   for (const release of releases) {
     for (const asset of release.assets) {
+    //for (const release of releases.filter(r => r.tag_name === 'v1.11.2')) {
       allReleases = [
         ...allReleases,
         {

@@ -118,6 +118,65 @@
     ]
   },
   {
+    "name": "v1.11.2",
+    "tag_name": "v1.11.2",
+    "published_at": "2026-12-16T10:25:21Z",
+    "prerelease": false,
+    "body": "This is essentially the same as v1.11.0:\r\n- v1.11.1: patched so that BCL is accessed at the new url bcl.nlr.gov now that bcl.nrel.gov was dropped without any redirects.\r\n- v1.11.2: patched for recent (eg 27.x) macOS arm64 where the app doesn't launch because it can't communicate with `MeasureManager`\r\n\r\n\r\n## What's changed:\r\n\r\n- [#907](https://github.com/openstudiocoalition/OpenStudioApplication/pull/907) - Fix [#899](https://github.com/openstudiocoalition/OpenStudioApplication/issues/899) - Don't hang forever waiting for the measure manager at startup\r\n\r\n**Full Changelog**: [v1.11.1...v1.11.2](https://github.com/openstudiocoalition/OpenStudioApplication/compare/v1.11.1...v1.11.2)",
+    "assets": [
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890114609",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-macOS13-arm64.dmg",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-macOS13-arm64.dmg"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890119184",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-macOS13-arm64.tar.gz",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-macOS13-arm64.tar.gz"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890192977",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-macOS13-x86_64.dmg",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-macOS13-x86_64.dmg"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890194120",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-macOS13-x86_64.tar.gz",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-macOS13-x86_64.tar.gz"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/889995328",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-Ubuntu22.04.deb",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-Ubuntu22.04.deb"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/889997895",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-Ubuntu22.04.tar.gz",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-Ubuntu22.04.tar.gz"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890009508",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-Ubuntu24.04.deb",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-Ubuntu24.04.deb"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890010379",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-Ubuntu24.04.tar.gz",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-Ubuntu24.04.tar.gz"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890210958",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-Windows.exe",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-Windows.exe"
+      },
+      {
+        "url": "https://api.github.com/repos/openstudiocoalition/OpenStudioApplication/releases/assets/890212133",
+        "name": "OpenStudioApplication-1.11.2+a4f0f88d29-Windows.zip",
+        "browser_download_url": "https://github.com/openstudiocoalition/OpenStudioApplication/releases/download/v1.11.2/OpenStudioApplication-1.11.2%2Ba4f0f88d29-Windows.zip"
+      }
+    ]
+  },
+  {
     "name": "v1.11.1",
     "tag_name": "v1.11.1",
     "published_at": "2026-06-17T11:30:54Z",

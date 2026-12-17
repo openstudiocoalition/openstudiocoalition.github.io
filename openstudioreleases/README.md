@@ -76,11 +76,19 @@ Reloaded: `sudo sysctl --system`
 This will parse the Github Releases and save a JSON at `src/releases/releases.json`
 
 **BEWARE**: If the assets have been gone from Github it will remove them.
-So instead, we let it parse only the most current releases, commit only the git hunks for the new releases. Remember to bump the semver version in scripts/getReleaseInfo.ts
+So instead, we let it parse only the most current releases. Remember to bump the semver version in scripts/getReleaseInfo.ts.
 
 ```bash
 yarn es scripts/getReleaseInfo.ts
 ```
+
+Then update the version filter in scripts/syncReleaseAssets.ts if needed and run:
+
+```bash
+yarn es scripts/syncReleaseAssets.ts
+```
+
+After running these scripts, restore the historical releases and assets in the working copy of `src/releases/releases.json` while keeping the new release hunks, **before building or testing the website**. Staging only the new hunks is not enough: the build reads the working copy, not the staged version.
 
 ## Firebase
 
